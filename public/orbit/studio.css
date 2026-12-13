@@ -1,0 +1,63 @@
+.auditGrid,.journalGrid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:3vw;border-block:var(--line);padding:1.5em 0;margin:1em 0;overflow-wrap:anywhere}
+.tabs,.legend{display:flex;gap:1.5em;flex-wrap:wrap}
+.tabs button,.past summary{font-weight:600;cursor:pointer;padding:.65em 0;border-bottom:4px solid transparent}
+.tabs .active{border-color:var(--red);color:var(--red)}
+.sourcePane{background:#21201e;color:var(--paper);padding:.7em;font:clamp(13px,1.12vw,17px)/1.6 monospace;min-width:0;align-self:start}
+.codeTitle{padding:.35em .5em;border-bottom:1px solid #696052}
+.sourcePane pre{overflow:auto;margin:.8em 0;white-space:pre}
+.sourcePane span{display:block;width:max-content;min-width:100%}
+.sourcePane i{display:inline-block;font-style:normal;color:#cfbca5;margin-right:1.3em}
+.sourcePane b{color:#ff977e}
+.focusLine{background:#773821}
+.sourcePane button{display:block;color:inherit;padding:.3em .55em;text-align:left;width:100%}
+.sourcePane .picked,.sourcePane button:hover{background:#49463f}
+.auditGrid p,.journalGrid p{font:1.22em/1.32 Georgia,serif;white-space:pre-line}
+.journalGrid{grid-template-columns:minmax(0,2fr) minmax(0,3fr);border:0;padding-top:0}
+.journalGrid>div+div{padding-left:3vw;border-left:var(--line)}
+.timeline{border-left:2px solid var(--red);margin:2em 0 1em .5em}
+.timeline button{display:block;text-align:left;position:relative;padding:1em;width:100%}
+.timeline button:before{content:"";background:currentColor;width:12px;height:12px;border-radius:50%;position:absolute;left:-7px;top:45%}
+.timeline .selected,.paper{background:#fae1d2}
+.timeline h3{margin-top:.35em}
+.paper{padding:1.2em}
+.past{margin:1.4em 0;border-block:var(--line)}
+.past .bar,.past p{padding:.7em 0;border-top:1px solid #dec9b7;overflow-wrap:anywhere}
+.terrain{height:clamp(280px,26vw,410px);position:relative;margin:2em 0}
+.terrain svg{position:absolute;left:7%;width:86%;height:100%;mask-image:linear-gradient(transparent,#000 17% 85%,transparent)}
+.stop{position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;padding:.4em;min-width:3em}
+.stop i{width:1.65em;height:1.65em;background:var(--paper);border:3px solid;border-radius:50%;display:grid;place-content:center;font-style:normal}
+.stop strong{position:absolute;top:-1.45em;white-space:nowrap;font-size:1.1em;letter-spacing:-.04em;background:var(--paper)}
+.stop:nth-child(odd) strong{top:100%}
+.passed i{background:#191715;color:white;border-color:#191715}
+.chosen i{background:var(--red);border-color:var(--paper);outline:2px solid var(--red);color:white}
+.lab{border-block:var(--line);margin-bottom:1em}
+.legend{margin:1em 0}
+.legend label{display:flex;gap:.55em;align-items:center;max-width:100%}
+.legend select{width:auto;max-width:85%;margin:0}
+.legend i{width:1.3em;height:.65em;background:#191715}
+.legend label+label i,.barTrack+.barTrack div{background:var(--red)}
+.comparison{display:grid;grid-template-columns:23% 1fr;margin-right:4em;align-items:center;padding:1em 0}
+.comparison>div{background:repeating-linear-gradient(to right,#d6c3af 0px,#d6c3af 1px,transparent 1px,transparent 20%)}
+.barTrack{display:flex;align-items:center;gap:.6em;margin:2px 0}
+.barTrack div{height:1.4em;background:#191715;flex-shrink:0}
+.scrollTable{overflow:auto;margin:1.5em 0}
+.cvTable{width:100%;border-collapse:collapse;text-align:left}
+.cvTable td,.cvTable th{border-block:var(--line);padding:.55em .4em}
+.cvTable th{font:600 .8em Arial;text-transform:uppercase}
+.cvTable td{font:1.3em Georgia}
+@media(max-width:760px){
+.auditGrid,.journalGrid{display:block}
+.auditGrid>div+div,.journalGrid>div+div{border:0;padding:0;margin-top:1.6em}
+.timeline{max-height:240px;overflow:auto;padding-left:.45em}
+.tabs{gap:.85em}
+.terrain{height:330px;background:repeating-radial-gradient(ellipse at 10% 85%,transparent 0 14px,#ead6c3 15px,transparent 16px);margin:1em 0}
+.terrain svg{display:none}
+.terrain:before{content:"";position:absolute;left:22px;top:26px;bottom:26px;width:4px;background:var(--red)}
+.terrain .stop{position:relative;inset:auto!important;transform:none;display:flex;gap:1em;height:55px;padding-left:11px;width:100%}
+.terrain .stop strong{position:static;white-space:normal}
+.comparison{display:block;padding:.5em 0}
+.comparison small{display:block;margin-bottom:.45em}
+.cvTable td{font-size:1em}
+.legend{gap:.5em}
+.careerTitle h1{font-size:clamp(36px,10vw,55px)}
+}

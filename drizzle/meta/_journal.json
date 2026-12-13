@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797142336720,
+      "tag": "0000_square_black_cat",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797144064381,
+      "tag": "0001_grey_red_wolf",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797144675012,
+      "tag": "0002_cold_thunderbolts",
+      "breakpoints": true
+    }
+  ]
+}
